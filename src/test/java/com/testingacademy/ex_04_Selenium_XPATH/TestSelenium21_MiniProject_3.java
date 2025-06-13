@@ -61,3 +61,5 @@ public class TestSelenium21_MiniProject_3 {
 // a[text()="oxd-icon"]
 
 
+
+//div[@id="divUserName"]/child::input

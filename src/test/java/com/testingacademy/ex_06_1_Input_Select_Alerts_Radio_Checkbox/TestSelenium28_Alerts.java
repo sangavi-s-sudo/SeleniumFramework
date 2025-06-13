@@ -1,4 +1,4 @@
-package com.testingacademy.ex_06_Input_Select_Alerts_Radio_Checkbox;
+package com.testingacademy.ex_06_1_Input_Select_Alerts_Radio_Checkbox;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.firefox.FirefoxDriver;

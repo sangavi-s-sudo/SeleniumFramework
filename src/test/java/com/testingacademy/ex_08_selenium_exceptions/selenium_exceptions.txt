@@ -1,0 +1,10 @@
+Exceptions:
+1.checked  Exceptions
+2.Unchecked  Exceptions
+These are java exceptions.
+
+
+Selenium WebDriver is a powerful tool for automated web testing , but it can encounter various exceptions which can be handled by selenium exceptions.
+
+
+webdriver is used to search for the elements

@@ -1,0 +1,23 @@
+What is Java script executor?
+
+It allows for executing the JS code within the context of the page.
+
+Why use Java script executor?
+1. Standard selenium locators (like Xpath pr CSS selectors ) failt to locate elements.
+2. You need to interact with elements  that are hidden or specific user tions like hover
+3. you need to perform actions  that are directly sup[ported by selenium commands.
+
+
+What is a web table?
+A web table is a way of representing the data in rows and columns.
+
+
+
+"<table>" - It defines a table. You can also say that it's the starting point of a table.
+
+<thead>
+<tbody>
+
+"<th>" - It defines a header cell, which means you should define your headings inside th tag.
+"<tr>" - It defines a row in a table.
+"<td>" - It defines a cell in a table. "td" always lie inside the tr tag.
