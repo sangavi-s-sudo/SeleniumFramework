@@ -13,6 +13,7 @@ public class TestSelenium10_MiniProject_Selenium extends CommonToALL{
     @Test
     public void test_Selenium01(){
         WebDriver driver = new FirefoxDriver();
+
         openBrowser(driver, "https://katalon-demo-cura.herokuapp.com");
 
         if (driver.getPageSource().contains("CURA Healthcare Service")) {
@@ -22,6 +23,12 @@ public class TestSelenium10_MiniProject_Selenium extends CommonToALL{
             Assert.fail("CURA Healthcare Service text is not visible");
             //throw new Exception("CURA Healthcare Service text is not visible");
         }
+        driver.get("dcew");
+        driver.getPageSource().contains("wedf");
+        driver.manage().window().maximize();
+        driver.getCurrentUrl();
+
+
 
         closeBrowser(driver);
 

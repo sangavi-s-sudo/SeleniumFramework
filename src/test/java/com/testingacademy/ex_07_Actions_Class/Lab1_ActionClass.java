@@ -27,6 +27,5 @@ public class Lab1_ActionClass {
         // build().perform(); to build this
 
 
-        driver.close();
     }
 }

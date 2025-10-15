@@ -31,6 +31,7 @@ public class TestSelenium21_MiniProject_3 {
 
         WebElement make_appontment_button = driver.findElement(By.xpath("//*[@id='btn-make-appointment']"));
         make_appontment_button.click();
+        //*[contains(test(),"Make"]
 
 //        WebElement  add_username = driver.findElement(By.xpath("//*[@id='txt-username']"));
 //        add_username.sendKeys("John Doe");

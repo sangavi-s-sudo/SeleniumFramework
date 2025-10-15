@@ -11,7 +11,6 @@ public class TestSelenim01 {
         FirefoxDriver driver = new FirefoxDriver();
         driver.get("https://sdet.live");
         driver.quit();
-        System.out.println("Selenium Test");
     }
 
 

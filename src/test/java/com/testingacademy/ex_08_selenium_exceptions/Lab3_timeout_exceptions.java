@@ -16,7 +16,7 @@ public class Lab3_timeout_exceptions {
     public void test_selenium_exceptions() throws InterruptedException {
         WebDriver driver = new FirefoxDriver();
         driver.get("https://google.com");
-
+// interview qn - hgow to get a timeout exception
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
         wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//textarea[@id='APjFqb']")));
 

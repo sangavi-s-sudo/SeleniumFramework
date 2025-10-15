@@ -17,23 +17,19 @@ public class Webtables_03_dynamic {
         WebDriver driver = new FirefoxDriver();
         driver.get("https://awesomeqa.com/webtable1.html");
         driver.manage().window().maximize();
+        WebElement findTable = driver.findElement(By.xpath("/html/body/table"));
 
-        // Find the xPath for the WebTable
-        // -> //table[@summary="Sample Table"]
+        List<WebElement> row = findTable.findElements(By.tagName("tr"));
 
-        WebElement table = driver.findElement(By.xpath("//table[@summary='Sample Table']/tbody"));
-
-
-        // rows and columns
-        List<WebElement> rows_tables = table.findElements(By.tagName("tr"));
-
-        for (int i = 0; i < rows_tables.size(); i++) {
-            List<WebElement> col = rows_tables.get(i).findElements(By.tagName("td"));
-            for (WebElement c : col) {
+        for (int i=0; i <row.size();i++ ){
+            List<WebElement> col = row.get(i).findElements(By.tagName("td"));
+            for(WebElement c : col ){
                 System.out.println(c.getText());
+
+
             }
-
-
         }
+        driver.quit();
+
     }
 }
