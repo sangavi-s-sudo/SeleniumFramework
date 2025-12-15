@@ -47,7 +47,7 @@ public class TestSelenium17_Project_Locators_Selenium_ID_CLASSNAME_NAME {
 
         // here is is unique becoz login-username value is found only once
 
-        WebElement email_input_box = driver.findElement(By.id("login-username")); // this is hpow the webdriver will find the elements
+        WebElement email_input_box = driver.findElement(By.id("login-username")); // this is how the webdriver will find the elements
 
         email_input_box.sendKeys("admin@admin.com");// used to send some data
         // here we are using the sendkeys method to send the data to the input box

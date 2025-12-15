@@ -25,7 +25,7 @@ public class lab5_drag_and_drop {
         WebElement to = driver.findElement(By.id("column-b"));
 
         actions.dragAndDrop(from,to).build().perform();
-Thread.sleep(2000);
+        Thread.sleep(2000);
         driver.close();
 
 

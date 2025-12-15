@@ -16,7 +16,7 @@ public class TestSelenium10_MiniProject_Selenium extends CommonToALL{
 
         openBrowser(driver, "https://katalon-demo-cura.herokuapp.com");
 
-        if (driver.getPageSource().contains("CURA Healthcare Service")) {
+        if (driver.getPageSource().contains("CURA Healthcares Service")) {
             System.out.println("Testcase Passed!");
             Assert.assertTrue(true);
         } else {

@@ -29,6 +29,7 @@ public class TestSelenium19_Mini_Project2_TagName {
         WebElement link = driver.findElement(By.cssSelector("a[data-qa='bericafeqo']"));
         link.click();
 
+        System.out.println(driver.getCurrentUrl());
         Assert.assertTrue(driver.getCurrentUrl().contains("free-trial"));
 
 

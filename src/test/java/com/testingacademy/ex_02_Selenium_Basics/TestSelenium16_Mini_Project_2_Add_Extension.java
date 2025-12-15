@@ -24,6 +24,7 @@ public class TestSelenium16_Mini_Project_2_Add_Extension {
         edgeOptions.addArguments("--window-size=1920,1080");
         edgeOptions.addExtensions(new File("src/test/java/com/thetestingacademy/ex02_Selenium_Basics/Adblock.crx"));
 
+
         WebDriver driver = new EdgeDriver(edgeOptions);
         driver.get("https://www.youtube.com/watch?v=BwTSxsAqlEc");
 

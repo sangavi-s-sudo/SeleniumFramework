@@ -21,7 +21,6 @@ public class TestSelenium02 {
 
         // Assert the URL - Validation - TestNG Assertions
         Assert.assertEquals(driver.getCurrentUrl(),"https://app.vwo.com/#/login");
-
         driver.quit(); // Close the session!
 
     }
